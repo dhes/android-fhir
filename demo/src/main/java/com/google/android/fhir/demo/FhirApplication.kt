@@ -48,7 +48,7 @@ class FhirApplication : Application(), DataCaptureConfig.Provider {
         enableEncryptionIfSupported = true,
         RECREATE_AT_OPEN,
         ServerConfiguration(
-          "https://hapi.fhir.org/baseR4/",
+          "https://enhanced.hopena.info/fhir/",
           httpLogger =
             HttpLogger(
               HttpLogger.Configuration(

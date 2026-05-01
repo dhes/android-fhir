@@ -1,0 +1,79 @@
+{
+    "_id": "95ea064b-8624-4644-9ba8-a50694f7166f",
+    "colName": "Hopena open server",
+    "created": "2026-04-30T21:41:49.485Z",
+    "sortNum": 10000,
+    "folders": [],
+    "requests": [
+        {
+            "_id": "a67951d9-69e1-4393-b506-5266d9bac5b1",
+            "colId": "95ea064b-8624-4644-9ba8-a50694f7166f",
+            "containerId": "",
+            "name": "capability statement",
+            "url": "metadata",
+            "method": "GET",
+            "sortNum": 10000,
+            "created": "2026-04-30T21:42:49.021Z",
+            "modified": "2026-04-30T21:42:49.022Z",
+            "headers": []
+        },
+        {
+            "_id": "235c0703-d98e-43be-a78c-48a712b78c7f",
+            "colId": "95ea064b-8624-4644-9ba8-a50694f7166f",
+            "containerId": "",
+            "name": "delete a patient",
+            "url": "Patient/2c1fff1c-a6e5-460a-a6a0-ed8c390f8852",
+            "method": "DELETE",
+            "sortNum": 20000,
+            "created": "2026-04-30T21:43:58.374Z",
+            "modified": "2026-04-30T21:43:58.375Z",
+            "headers": []
+        },
+        {
+            "_id": "26e2dc0d-fed3-4ee6-9ae8-e290736b70a9",
+            "colId": "95ea064b-8624-4644-9ba8-a50694f7166f",
+            "containerId": "",
+            "name": "expunge a patient",
+            "url": "Patient/2c1fff1c-a6e5-460a-a6a0-ed8c390f8852/$expunge",
+            "method": "POST",
+            "sortNum": 30000,
+            "created": "2026-04-30T21:45:26.802Z",
+            "modified": "2026-04-30T21:45:26.802Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"resourceType\": \"Parameters\",",
+                    "  \"parameter\": [",
+                    "    {",
+                    "      \"name\": \"limit\",",
+                    "      \"valueInteger\": 1000",
+                    "    },",
+                    "    {",
+                    "      \"name\": \"expungeDeletedResources\",",
+                    "      \"valueBoolean\": true",
+                    "    },",
+                    "    {",
+                    "      \"name\": \"expungePreviousVersions\",",
+                    "      \"valueBoolean\": true",
+                    "    }",
+                    "  ]",
+                    "}"
+                ],
+                "form": []
+            }
+        }
+    ],
+    "settings": {
+        "headers": [
+            {
+                "name": "Content-Type",
+                "value": "application/fhir+json"
+            }
+        ],
+        "options": {
+            "baseUrl": "https://enhanced.hopena.info/fhir/"
+        }
+    }
+}
