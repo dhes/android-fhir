@@ -104,6 +104,12 @@ object Releases {
     const val versionCode = 1
     const val versionName = "1.0"
   }
+
+  object CxcaMng {
+    const val applicationId = "health.hopena.cxca.mng"
+    const val versionCode = 1
+    const val versionName = "0.1.0"
+  }
 }
 
 fun Project.publishArtifact(artifact: LibraryArtifact) {

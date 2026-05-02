@@ -73,6 +73,8 @@ include(
 
 include(":workflow_demo")
 
+include(":cxca_mng")
+
 include(":datacapture-kmp")
 
 include(":sdc-kmp-demo")
